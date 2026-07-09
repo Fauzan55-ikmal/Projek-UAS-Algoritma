@@ -4,9 +4,9 @@
         <attribute name="name" value="Flowgorithm"/>
         <attribute name="authors" value="Fauzan"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-07-09 12:48:17 PM"/>
+        <attribute name="saved" value="2026-07-09 12:53:57 PM"/>
         <attribute name="created" value="ZmF1emFuO0ZBVVpBTjsyMDI2LTA3LTA5OzEyOjI5OjQ1IFBNOzIzOTE="/>
-        <attribute name="edited" value="ZmF1emFuO0ZBVVpBTjsyMDI2LTA3LTA5OzEyOjQ4OjE3IFBNOzg7MjUwNg=="/>
+        <attribute name="edited" value="ZmF1emFuO0ZBVVpBTjsyMDI2LTA3LTA5OzEyOjUzOjU3IFBNOzk7MjUwNw=="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -18,7 +18,17 @@
             <for variable="i" start="0" end="24" direction="inc" step="1">
                 <assign variable="kursi[i]" expression="&quot;[0]&quot;"/>
             </for>
-            <while expression="lanjut == &quot;y&quot; or lanjut == &quot;Y&quot;"/>
+            <while expression="lanjut == &quot;y&quot; or lanjut == &quot;Y&quot;">
+                <output expression="&quot;=== DENAH BIOSKOP ===&quot;" newline="True"/>
+                <for variable="i" start="0" end="4" direction="inc" step="1">
+                    <for variable="j" start="0" end="4" direction="inc" step="1">
+                        <assign variable="indeks" expression="(i * 5) + j"/>
+                        <output expression="kursi[indeks] &amp; &quot; &quot;" newline="False"/>
+                    </for>
+                    <output expression="" newline="True"/>
+                </for>
+                <output expression="&quot;=====================&quot;" newline="True"/>
+            </while>
         </body>
     </function>
 </flowgorithm>
