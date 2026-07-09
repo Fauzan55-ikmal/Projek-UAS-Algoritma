@@ -4,9 +4,9 @@
         <attribute name="name" value="Flowgorithm"/>
         <attribute name="authors" value="Fauzan"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-07-09 12:53:57 PM"/>
+        <attribute name="saved" value="2026-07-09 12:55:47 PM"/>
         <attribute name="created" value="ZmF1emFuO0ZBVVpBTjsyMDI2LTA3LTA5OzEyOjI5OjQ1IFBNOzIzOTE="/>
-        <attribute name="edited" value="ZmF1emFuO0ZBVVpBTjsyMDI2LTA3LTA5OzEyOjUzOjU3IFBNOzk7MjUwNw=="/>
+        <attribute name="edited" value="ZmF1emFuO0ZBVVpBTjsyMDI2LTA3LTA5OzEyOjU1OjQ3IFBNOzEwOzI1NDg="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -29,6 +29,10 @@
                 </for>
                 <output expression="&quot;=====================&quot;" newline="True"/>
             </while>
+            <output expression="&quot;Masukkan Nomor Baris (0-4): &quot;" newline="True"/>
+            <input variable="baris"/>
+            <output expression="&quot;Masukkan Nomor Kolom (0-4): &quot;" newline="True"/>
+            <input variable="kolom"/>
         </body>
     </function>
 </flowgorithm>
