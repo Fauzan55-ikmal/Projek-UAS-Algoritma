@@ -1,0 +1,56 @@
+START
+    // Deklarasi Variabel
+    DECLARE String kursi[25]
+    DECLARE Integer i, j, baris, kolom, indeks
+    DECLARE String lanjut = "y"
+
+    // 1. ISI AWAL DENAH (Inisialisasi semua kursi jadi kosong)
+    FOR i = 0 TO 24
+        kursi[i] = "[O]"
+    END FOR
+
+    // 2. LOOPING UTAMA PROGRAM
+    WHILE lanjut == "y" OR lanjut == "Y"
+        
+        // Tampilkan Denah 5x5 ke Layar
+        PRINT "=== DENAH BIOSKOP ==="
+        FOR i = 0 TO 4          // i bertindak sebagai Baris
+            FOR j = 0 TO 4      // j bertindak sebagai Kolom
+                indeks = (i * 5) + j
+                PRINT kursi[indeks] + " "
+            END FOR
+            PRINT NEWLINE       // Pindah baris baru di layar
+        END FOR
+        PRINT "====================="
+
+        // Input Koordinat dari User
+        PRINT "Masukkan Nomor Baris (0-4): "
+        INPUT baris
+        PRINT "Masukkan Nomor Kolom (0-4): "
+        INPUT kolom
+
+        // 3. VALIDASI ERROR (Cek input ngawur)
+        IF baris < 0 OR baris > 4 OR kolom < 0 OR kolom > 4 THEN
+            PRINT "Error: Nomor baris atau kolom salah! (Hanya 0 sampai 4)"
+        ELSE
+            // Hitung posisi kotak di dalam memori
+            indeks = (baris * 5) + kolom
+
+            // 4. CEK STATUS & EKSEKUSI (Cek kursi sudah terisi atau belum)
+            IF kursi[indeks] == "[X]" THEN
+                PRINT "Error: Kursi ini sudah di-booking orang lain!"
+            ELSE
+                // Ubah status jadi Terisi
+                kursi[indeks] = "[X]"
+                PRINT "Sukses: Kursi berhasil di-booking!"
+                PRINT "Silahkan bayar ke kasir untuk cetak bon pembayaran."
+            END IF
+        END IF
+
+        // Opsi untuk mengulang atau keluar
+        PRINT "Mau booking kursi lagi? (y/n): "
+        INPUT lanjut
+    END WHILE
+
+    PRINT "Terima kasih telah menggunakan sistem bioskop!"
+END
