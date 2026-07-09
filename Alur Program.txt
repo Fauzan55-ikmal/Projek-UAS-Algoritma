@@ -1,0 +1,8 @@
+Tema: Sistem Pemesanan Tiket Bioskop
+
+Alur Proses:
+1. Tampilkan Denah: Program cetak grid kursi kosong [ ].
+2. Input User: User pilih koordinat Baris dan Kolom.
+3. Cek Status: Program cek, kursinya masih kosong [ ] atau udah keisi [X]?
+4. Eksekusi: Kalau kosong, ubah jadi [X] dan tampilkan pesan "Berhasil Booking".
+5. Output: Tampilkan kembali denah yang sudah terupdate.
