@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Flowgorithm"/>
+        <attribute name="authors" value="Fauzan"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-09 12:41:41 PM"/>
+        <attribute name="created" value="ZmF1emFuO0ZBVVpBTjsyMDI2LTA3LTA5OzEyOjI5OjQ1IFBNOzIzOTE="/>
+        <attribute name="edited" value="ZmF1emFuO0ZBVVpBTjsyMDI2LTA3LTA5OzEyOjQxOjQxIFBNOzU7MjQ5Mw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="kursi" type="String" array="True" size="25"/>
+            <declare name="i, j, baris, kolom, indeks" type="Integer" array="False" size=""/>
+            <declare name="lanjut" type="String" array="False" size=""/>
+        </body>
+    </function>
+</flowgorithm>
