@@ -4,15 +4,15 @@
         <attribute name="name" value="Flowgorithm"/>
         <attribute name="authors" value="Fauzan"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-07-09 12:59:58 PM"/>
+        <attribute name="saved" value="2026-07-09 01:28:37 PM"/>
         <attribute name="created" value="ZmF1emFuO0ZBVVpBTjsyMDI2LTA3LTA5OzEyOjI5OjQ1IFBNOzIzOTE="/>
-        <attribute name="edited" value="ZmF1emFuO0ZBVVpBTjsyMDI2LTA3LTA5OzEyOjU5OjU4IFBNOzEyOzI1NTY="/>
+        <attribute name="edited" value="ZmF1emFuO0ZBVVpBTjsyMDI2LTA3LTA5OzAxOjI4OjM3IFBNOzIyOzI1NDg="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
             <declare name="kursi" type="String" array="True" size="25"/>
-            <declare name="i, j, baris, kolom, indeks" type="Integer" array="False" size=""/>
+            <declare name="i, j, a, b, baris, kolom, indeks" type="Integer" array="False" size=""/>
             <declare name="lanjut" type="String" array="False" size=""/>
             <assign variable="lanjut" expression="&quot;y&quot;"/>
             <for variable="i" start="0" end="24" direction="inc" step="1">
@@ -20,38 +20,38 @@
             </for>
             <while expression="lanjut == &quot;y&quot; or lanjut == &quot;Y&quot;">
                 <output expression="&quot;=== DENAH BIOSKOP ===&quot;" newline="True"/>
-                <for variable="i" start="0" end="4" direction="inc" step="1">
-                    <for variable="j" start="0" end="4" direction="inc" step="1">
-                        <assign variable="indeks" expression="(i * 5) + j"/>
+                <for variable="a" start="0" end="4" direction="inc" step="1">
+                    <for variable="b" start="0" end="4" direction="inc" step="1">
+                        <assign variable="indeks" expression="(a * 5) + b"/>
                         <output expression="kursi[indeks] &amp; &quot; &quot;" newline="False"/>
                     </for>
-                    <output expression="" newline="True"/>
+                    <output expression="&quot;&quot;" newline="True"/>
                 </for>
                 <output expression="&quot;=====================&quot;" newline="True"/>
+                <output expression="&quot;Masukkan Nomor Baris (0-4): &quot;" newline="True"/>
+                <input variable="baris"/>
+                <output expression="&quot;Masukkan Nomor Kolom (0-4): &quot;" newline="True"/>
+                <input variable="kolom"/>
+                <if expression="baris &lt; 0 or baris &gt; 4 or kolom &lt; 0 or kolom &gt; 4">
+                    <then>
+                        <output expression="&quot;Error: Nomor baris atau kolom salah! (Hanya 0 sampai 4)&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <if expression="kursi[(baris * 5) + kolom] == &quot;[X]&quot;">
+                            <then>
+                                <output expression="&quot;Error: Kursi ini sudah di-booking orang lain!&quot;" newline="True"/>
+                            </then>
+                            <else>
+                                <assign variable="kursi[(baris * 5) + kolom]" expression="&quot;[X]&quot;"/>
+                                <output expression="&quot;Sukses: Kursi berhasil di-booking!&quot;" newline="True"/>
+                                <output expression="&quot;Silahkan bayar ke kasir untuk cetak bon pembayaran.&quot;" newline="True"/>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+                <output expression="&quot;Mau booking kursi lagi? (y/n): &quot;" newline="True"/>
+                <input variable="lanjut"/>
             </while>
-            <output expression="&quot;Masukkan Nomor Baris (0-4): &quot;" newline="True"/>
-            <input variable="baris"/>
-            <output expression="&quot;Masukkan Nomor Kolom (0-4): &quot;" newline="True"/>
-            <input variable="kolom"/>
-            <if expression="baris &lt; 0 or baris &gt; 4 or kolom &lt; 0 or kolom &gt; 4">
-                <then>
-                    <output expression="&quot;Error: Nomor baris atau kolom salah! (Hanya 0 sampai 4)&quot;" newline="True"/>
-                </then>
-                <else>
-                    <if expression="kursi[(baris * 5) + kolom] == &quot;[X]&quot;">
-                        <then>
-                            <output expression="&quot;Error: Kursi ini sudah di-booking orang lain!&quot;" newline="True"/>
-                        </then>
-                        <else>
-                            <assign variable="kursi[(baris * 5) + kolom]" expression="&quot;[X]&quot;"/>
-                            <output expression="&quot;Sukses: Kursi berhasil di-booking!&quot;" newline="True"/>
-                            <output expression="&quot;Silahkan bayar ke kasir untuk cetak bon pembayaran.&quot;" newline="True"/>
-                        </else>
-                    </if>
-                </else>
-            </if>
-            <output expression="&quot;Mau booking kursi lagi? (y/n): &quot;" newline="True"/>
-            <input variable="lanjut"/>
         </body>
     </function>
 </flowgorithm>
