@@ -4,9 +4,9 @@
         <attribute name="name" value="Flowgorithm"/>
         <attribute name="authors" value="Fauzan"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-07-09 12:55:47 PM"/>
+        <attribute name="saved" value="2026-07-09 12:58:47 PM"/>
         <attribute name="created" value="ZmF1emFuO0ZBVVpBTjsyMDI2LTA3LTA5OzEyOjI5OjQ1IFBNOzIzOTE="/>
-        <attribute name="edited" value="ZmF1emFuO0ZBVVpBTjsyMDI2LTA3LTA5OzEyOjU1OjQ3IFBNOzEwOzI1NDg="/>
+        <attribute name="edited" value="ZmF1emFuO0ZBVVpBTjsyMDI2LTA3LTA5OzEyOjU4OjQ3IFBNOzExOzI1NTI="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -33,6 +33,23 @@
             <input variable="baris"/>
             <output expression="&quot;Masukkan Nomor Kolom (0-4): &quot;" newline="True"/>
             <input variable="kolom"/>
+            <if expression="baris &lt; 0 or baris &gt; 4 or kolom &lt; 0 or kolom &gt; 4">
+                <then>
+                    <output expression="&quot;Error: Nomor baris atau kolom salah! (Hanya 0 sampai 4)&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="kursi[(baris * 5) + kolom] == &quot;[X]&quot;">
+                        <then>
+                            <output expression="&quot;Error: Kursi ini sudah di-booking orang lain!&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <assign variable="kursi[(baris * 5) + kolom]" expression="&quot;[X]&quot;"/>
+                            <output expression="&quot;Sukses: Kursi berhasil di-booking!&quot;" newline="True"/>
+                            <output expression="&quot;Silahkan bayar ke kasir untuk cetak bon pembayaran.&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
         </body>
     </function>
 </flowgorithm>
