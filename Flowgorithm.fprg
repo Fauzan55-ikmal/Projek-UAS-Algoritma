@@ -4,9 +4,9 @@
         <attribute name="name" value="Flowgorithm"/>
         <attribute name="authors" value="Fauzan"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-07-09 12:43:09 PM"/>
+        <attribute name="saved" value="2026-07-09 12:44:59 PM"/>
         <attribute name="created" value="ZmF1emFuO0ZBVVpBTjsyMDI2LTA3LTA5OzEyOjI5OjQ1IFBNOzIzOTE="/>
-        <attribute name="edited" value="ZmF1emFuO0ZBVVpBTjsyMDI2LTA3LTA5OzEyOjQzOjA5IFBNOzY7MjUwMA=="/>
+        <attribute name="edited" value="ZmF1emFuO0ZBVVpBTjsyMDI2LTA3LTA5OzEyOjQ0OjU5IFBNOzc7MjUwNw=="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -15,6 +15,9 @@
             <declare name="i, j, baris, kolom, indeks" type="Integer" array="False" size=""/>
             <declare name="lanjut" type="String" array="False" size=""/>
             <assign variable="lanjut" expression="&quot;y&quot;"/>
+            <for variable="i" start="0" end="24" direction="inc" step="1">
+                <assign variable="kursi[i]" expression="&quot;[0]&quot;"/>
+            </for>
         </body>
     </function>
 </flowgorithm>
