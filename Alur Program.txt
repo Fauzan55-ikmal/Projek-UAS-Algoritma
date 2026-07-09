@@ -10,3 +10,11 @@ Alur Proses:
 Catatan Error:
 1. Gimana kalau user pilih kursi yang sudah ada tanda [X]-nya? (Program nolak dan minta pilih ulang).
 2. Gimana kalau user ngetik angka ngawur di luar jangkauan? (Misal ngetik angka 9, padahal index cuma ada 0 sampai 4).
+
+Tulis ringkasan singkat ini di bagian bawah atau samping catatan lu biar pas diterjemahin ke kodingan jadi gampang:
+1. Rumus Update: kursi[baris][kolom] = 'X'.
+2. Maksudnya: Alamat koordinat yang dipilih user langsung mengganti isi karakter dari kosong jadi terisi.
+
+Tulis poin penutup ini di bagian paling bawah kertas lu:
+1. Sistem Looping: Bungkus proses dari pilih kursi sampai cetak ulang denah pakai while atau do-while.
+2. Kondisi Berhenti: Kasih opsi pilihan buat keluar program (misal ketik keluar atau n) kalau transaksi bioskopnya udah selesai.
